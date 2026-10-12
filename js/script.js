@@ -106,6 +106,16 @@ const videos = [
     youtubeId: '30pEmPW4P-0',
     thumbnail: 'assets/images/Thumbnail.jpg'
   },
+  {
+    title: 'Unusual Demont',
+    description: 'Company [Official Music Video]',
+    youtubeId: 'hy4HhWOmjuQ'
+  },
+    {
+    title: 'Gwen Bunn',
+    description: 'Extra Mile [Official Music Video]',
+    youtubeId: 'D2p3FGeNtzc'
+  },
   { title: 'Conductor Williams & Bart Oatmeal', 
     description: 'GOH  [Official Music Video]',
     youtubeId: 'Mrq-F52KguY' 
@@ -116,19 +126,9 @@ const videos = [
     youtubeId: 'l61OVu_VVak'
   },
   {
-    title: 'Unusual Demont',
-    description: 'Company [Official Music Video]',
-    youtubeId: 'hy4HhWOmjuQ'
-  },
-  {
     title: 'Jade LeMac',
     description: 'Sleeping with the Lights On [Official Music Video]',
     youtubeId: 'jHukgl8QC94'
-  },
-  {
-    title: 'Gwen Bunn',
-    description: 'Extra Mile [Official Music Video]',
-    youtubeId: 'D2p3FGeNtzc'
   },
    {
     title: 'Kwame Adu',
