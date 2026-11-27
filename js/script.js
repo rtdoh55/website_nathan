@@ -101,6 +101,11 @@ document.addEventListener('DOMContentLoaded', function () {
 // =========================
 const videos = [
   {
+    title: 'LAZER DIM 700',
+    description: 'need space to think [Official Music Video]',
+    youtubeId: 'Zf77kgtMjoM'
+  },
+  {
     title: 'Smokepurpp',
     description: 'SHE DA BIRTHDAY [Official Music Video]',
     youtubeId: '30pEmPW4P-0',
