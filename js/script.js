@@ -105,6 +105,11 @@ const videos = [
     description: 'need space to think [Official Music Video]',
     youtubeId: 'Zf77kgtMjoM'
   },
+   {
+    title: 'Eric Bellinger & Amber Cosich',
+    description: 'Influence [Official Music Video]',
+    youtubeId: 'IScv-dxAaW4'
+  },
   {
     title: 'Smokepurpp',
     description: 'SHE DA BIRTHDAY [Official Music Video]',
